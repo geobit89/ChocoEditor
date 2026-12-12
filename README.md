@@ -8,7 +8,9 @@ Este proyecto forma parte del Sistema de Interpretación de Guitarra (SIG), pero
 Aplicación estática servida desde `index.html`; no requiere compilación. Para GitHub Pages: Settings → Pages → Deploy from a branch → `main` → `/(root)`.
 
 ## Alcance de esta versión
-- 8 grupos y 4 pulsadores por grupo.
+- Hasta 8 grupos y 4 pulsadores por grupo.
+- Compactación automática de grupos ocupados para eliminar huecos, preservando el orden y moviendo bloques completos de memoria.
+- Los grupos solo se consideran vacíos si todo su bloque está a cero; los datos no interpretados se conservan como ocupación.
 - Una secuencia primaria por pulsador, hasta 16 mensajes MIDI.
 - Parser explícito `[BANK 1..8]` y `[SWITCH A..D]`.
 - Lectura completa, copia de seguridad, vista previa, escritura y lectura posterior byte a byte.
