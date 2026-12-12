@@ -1,0 +1,226 @@
+# CHOCOEDITOR - CHOCOLATE PLUS
+
+# PLANTILLA MAESTRA TXT v0.2
+# 8 grupos de memoria (BANK 1..8) x 4 pulsadores (A..D).
+# Una secuencia primaria por pulsador: Bank A, maximo 16 registros.
+# Bank B/segunda secuencia se conserva sin modificar.
+
+# SINTAXIS
+# CH canal CC numero valor
+# CH canal PC programa
+# PC programa BANK msb lsb  (expande CC0 + CC32 + PC)
+# CC numero valor y PC programa usan canal 1 por defecto.
+# Los comentarios empiezan con #.
+
+# SEGURIDAD
+# Bloque sin instrucciones = conservar lo que ya hay en el pedal.
+# Para borrar intencionalmente una secuencia, escribe # CLEAR dentro del bloque.
+# No rellenes todos los bloques con datos de ejemplo: se programan literalmente.
+
+[BANK 1]
+
+[SWITCH A]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH B]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH C]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH D]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[BANK 2]
+
+[SWITCH A]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH B]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH C]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH D]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[BANK 3]
+
+[SWITCH A]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH B]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH C]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH D]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[BANK 4]
+
+[SWITCH A]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH B]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH C]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH D]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[BANK 5]
+
+[SWITCH A]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH B]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH C]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH D]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[BANK 6]
+
+[SWITCH A]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH B]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH C]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH D]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[BANK 7]
+
+[SWITCH A]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH B]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH C]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH D]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[BANK 8]
+
+[SWITCH A]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH B]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH C]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
+
+[SWITCH D]
+# Cancion: <nombre de la cancion>
+# Funcion: <descripcion>
+# Ejemplo (quitar # para usar):
+# CH 1 PC 7
